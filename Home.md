@@ -16,6 +16,6 @@ A continuación explicaré cual es la función de cada comando:
 + git branch: sirve para crear nuevas ramas
 + git checkout: sirve para pasar de una rama a otra
 + git merge: sirve para unir dos ramas
-+ git push: sirve para subir los cambios a un repositorio remoto
-+ git pull: sirve para traer los cambios hechos en el repositorio remoto al repositorio local
++ git push: sirve para subir los cambios a un repositorio remoto(origin master...)
++ git pull: sirve para traer los cambios hechos en el repositorio remoto al repositorio local(origin master...)
 + .gitignore: sirve para hacer que git ignore archivos especificos,por ejemplo para que ciertos archivos no se tomen en cuenta al hacer un commit
