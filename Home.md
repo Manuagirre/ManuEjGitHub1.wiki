@@ -19,5 +19,5 @@ A continuación explicaré cual es la función de cada comando:
 + git push: sirve para subir los cambios a un repositorio remoto(origin master...)
 + git pull: sirve para traer los cambios hechos en el repositorio remoto al repositorio local(origin master...)
 + .gitignore: sirve para hacer que git ignore archivos especificos,por ejemplo para que ciertos archivos no se tomen en cuenta al hacer un commit
-+git reset --hard:sirve para deshacer un commit y eliminarlo completamente
-+git reset --soft:sirve para deshacer un commit pero deja los archivos en el stage
++ git reset --hard:sirve para deshacer un commit y eliminarlo completamente
++ git reset --soft:sirve para deshacer un commit pero deja los archivos en el stage
